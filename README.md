@@ -45,8 +45,8 @@
 ## 数据概览
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zhang-haitao-repo&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&bg_color=0d1117&height=180" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhang-haitao-repo&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" alt="Top languages">
+  <img src="assets/stats.svg" alt="GitHub stats" width="48%">
+  <img src="assets/languages.svg" alt="Top languages" width="48%">
 </div>
 
 ### 贡献热力图

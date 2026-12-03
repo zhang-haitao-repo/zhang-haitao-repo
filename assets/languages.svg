@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="216" viewBox="0 0 460 216" role="img" aria-label="Top languages">
+<rect width="460" height="216" rx="8" fill="#0d1117"/>
+<text x="20" y="26" font-family="sans-serif" font-size="14" font-weight="600" fill="#c9d1d9">主要语言</text>
+<text x="20" y="54" font-family="sans-serif" font-size="11" fill="#c9d1d9">C</text>
+<rect x="100" y="44" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="100" y="44" width="285.3" height="12" rx="6" fill="#555555"/>
+<text x="410" y="54" font-family="sans-serif" font-size="10" fill="#8b949e">95.1%</text>
+<text x="20" y="80" font-family="sans-serif" font-size="11" fill="#c9d1d9">Assembly</text>
+<rect x="100" y="70" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="100" y="70" width="5.2" height="12" rx="6" fill="#6E4C13"/>
+<text x="410" y="80" font-family="sans-serif" font-size="10" fill="#8b949e">1.7%</text>
+<text x="20" y="106" font-family="sans-serif" font-size="11" fill="#c9d1d9">C++</text>
+<rect x="100" y="96" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="100" y="96" width="2.9" height="12" rx="6" fill="#f34b7d"/>
+<text x="410" y="106" font-family="sans-serif" font-size="10" fill="#8b949e">1.0%</text>
+<text x="20" y="132" font-family="sans-serif" font-size="11" fill="#c9d1d9">Python</text>
+<rect x="100" y="122" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="100" y="122" width="2.3" height="12" rx="6" fill="#3572A5"/>
+<text x="410" y="132" font-family="sans-serif" font-size="10" fill="#8b949e">0.8%</text>
+<text x="20" y="158" font-family="sans-serif" font-size="11" fill="#c9d1d9">Jupyter Notebook</text>
+<rect x="100" y="148" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="100" y="148" width="2.3" height="12" rx="6" fill="#DA5B0B"/>
+<text x="410" y="158" font-family="sans-serif" font-size="10" fill="#8b949e">0.8%</text>
+<text x="20" y="184" font-family="sans-serif" font-size="11" fill="#c9d1d9">Makefile</text>
+<rect x="100" y="174" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="100" y="174" width="2.0" height="12" rx="6" fill="#427819"/>
+<text x="410" y="184" font-family="sans-serif" font-size="10" fill="#8b949e">0.2%</text>
+</svg>

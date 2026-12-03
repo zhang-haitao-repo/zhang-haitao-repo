@@ -55,15 +55,11 @@
   <img src="assets/contributions.svg" alt="Contribution heatmap - past year" width="100%">
 </div>
 
-<details>
-<summary><b>实时动态版</b>（贪蛇动画 + 贡献趋势折线图，需网络可访问第三方图床）</summary>
+### 贡献趋势
 
 <div align="center">
-  <img src="https://github-contribution-grid-snake.vercel.app/snake.svg?user=zhang-haitao-repo&theme=dark" alt="Animated contribution snake">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zhang-haitao-repo&bg_color=0d1117&color=a78bfa&line=22d3ee&point=c9d1d9&hide_border=true&height=220" alt="Contribution activity graph">
+  <img src="assets/trend.svg" alt="Animated contribution trend" width="100%">
 </div>
-
-</details>
 
 ---
 

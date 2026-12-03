@@ -26,6 +26,7 @@ jobs:
           python fetch_contrib.py
           python gen_heatmap.py
           python gen_stats.py
+          python gen_trend.py
 
       - name: Commit updated cards
         run: |
